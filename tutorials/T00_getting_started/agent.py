@@ -1,3 +1,5 @@
+
+
 """T00 Question 2: a simple reflex agent for the two-square vacuum world (Week 1a).
 
 The world has two squares, "A" and "B". Each square is "Clean" or "Dirty".
@@ -15,8 +17,12 @@ def reflex_vacuum_agent(location: str, status: str) -> str:
     Returns:
         One of "Suck", "Left" or "Right".
     """
-    # TODO: complete this function using condition-action rules.
-    raise NotImplementedError("Complete reflex_vacuum_agent")
+    if status == "Dirty":
+        return "Suck"
+    elif location == "A":
+        return "Right"
+    elif location == "B":
+        return "Left"
 
 
 if __name__ == "__main__":
